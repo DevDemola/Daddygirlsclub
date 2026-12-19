@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17105C" />
+    <title>Daddy's Girls Club</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'deep-indigo': '#17105C',
+              'vibrant-magenta': '#E500C8',
+              'warm-gold': '#E9C64B',
+              'soft-lavender': '#F3EFFD',
+              'soft-rose': '#FFECF5',
+              'warm-offwhite': '#FFFBFF',
+              'gold-tint': '#FFF0C8',
+              'indigo-tint': '#E3DFFF',
+              'success': '#1B6E3A',
+              'on-success': '#FFFFFF',
+              'warning': '#8F7400',
+              'on-warning': '#FFFFFF',
+              'light-primary': '#17105C',
+              'light-on-primary': '#FFFFFF',
+              'light-primary-container': '#E3DFFF',
+              'light-on-primary-container': '#140C59',
+              'light-secondary': '#AE0098',
+              'light-on-secondary': '#FFFFFF',
+              'light-secondary-container': '#FFECF5',
+              'light-on-secondary-container': '#3A0031',
+              'light-tertiary': '#725C00',
+              'light-on-tertiary': '#FFFFFF',
+              'light-tertiary-container': '#FFF0C8',
+              'light-on-tertiary-container': '#231B00',
+              'light-surface': '#FFFFFF',
+              'light-surface-dim': '#F3EFF6',
+              'light-surface-container-low': '#FFFBFF',
+              'light-surface-container': '#F3EFFD',
+              'light-surface-container-high': '#E4E1EE',
+              'light-on-surface': '#1C1B20',
+              'light-on-surface-variant': '#474650',
+              'light-outline': '#787682',
+              'light-outline-variant': '#C8C5D2',
+              'light-error': '#BA1A1A',
+              'light-on-error': '#FFFFFF',
+              'dark-primary': '#C4C0FF',
+              'dark-on-primary': '#140C59',
+              'dark-surface': '#140C59',
+              'dark-on-surface': '#F3EFFD',
+              'dark-on-surface-variant': '#C8C5D2',
+              'dark-outline': '#928F9C'
+            },
+            borderRadius: {
+              sm: '6px',
+              DEFAULT: '12px',
+              md: '16px',
+              lg: '20px',
+              xl: '24px',
+              '2xl': '32px',
+              full: '9999px'
+            },
+            spacing: {
+              'gutter-xs': '4px',
+              'gutter-sm': '8px',
+              'gutter-md': '16px',
+              'gutter-lg': '24px',
+              'gutter-xl': '32px',
+              'section-sm': '48px',
+              'section-md': '64px',
+              'section-lg': '96px'
+            },
+            fontFamily: {
+              display: ['"Plus Jakarta Sans"', 'sans-serif'],
+              headline: ['"Plus Jakarta Sans"', 'sans-serif'],
+              title: ['"Plus Jakarta Sans"', 'sans-serif'],
+              body: ['"DM Sans"', 'sans-serif'],
+              label: ['"DM Sans"', 'sans-serif']
+            },
+            fontSize: {
+              'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+              'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+              'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '800' }],
+              'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '800' }],
+              'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+              'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+              'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+              'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+              'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+              'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+              'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+              'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+              'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+              'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+              'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+              'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '700' }]
+            }
+          }
+        }
+      };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  </head>
+  <body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
