@@ -4,11 +4,10 @@ import StaticPage from '../components/StaticPage';
 export default function ProgrammesPage() {
   const onMount = () => {
     const cards = document.querySelectorAll('[data-programme-card]');
-    const panels = document.querySelectorAll('[data-programme-panel]');
     const activateCard = (activeCard) => {
-      cards.forEach((card) => card.classList.toggle('lg:flex-[1.4]', card === activeCard));
-      cards.forEach((card) => card.classList.toggle('lg:flex-1', card !== activeCard));
-      panels.forEach((panel) => panel.classList.toggle('hidden', panel.dataset.programmePanel !== activeCard.dataset.programmeCard));
+      cards.forEach((card) => {
+        card.dataset.active = String(card === activeCard);
+      });
     };
     const handlers = [];
     cards.forEach((card) => {
